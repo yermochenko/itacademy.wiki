@@ -12,4 +12,6 @@
 
 [Создание нового проекта в Eclipse](subsid-new-project)
 
+[Изменение перспективы в Eclipse](subsid-change-perspective)
+
 [Горячие клавиши Eclipse](subsid-hotkeys)

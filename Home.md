@@ -10,4 +10,6 @@
 
 ## Дополнительные материалы
 
+[Создание нового проекта в Eclipse](subsid-new-project)
+
 [Горячие клавиши Eclipse](subsid-hotkeys)

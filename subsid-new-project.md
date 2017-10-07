@@ -12,7 +12,7 @@
 
 ![контекстное меню Package Explorer](https://github.com/yermochenko/itacademy/blob/master/pic/subsid-new-page/screen-03.png)
 
-В подменю выбрать пункт `Java Project`
+В подменю выбрать пункт `Java Project` (если этот пункт отсутствует, возможно, у Вас включена другая [перспектива, которую необходимо переключить](subsid-change-perspective)):
 
 ![подменю New контекстного меню Package Explorer](https://github.com/yermochenko/itacademy/blob/master/pic/subsid-new-page/screen-04.png)
 

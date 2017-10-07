@@ -2,12 +2,12 @@
 
 После запуска среды программирования Eclipse должно открыться следующее окно:
 
-![рабочее окно Eclipse](master/pic/subsid-new-page/screen-01.png)
+![рабочее окно Eclipse](https://github.com/yermochenko/itacademy/blob/master/pic/subsid-new-page/screen-01.png)
 
 Для создания нового проекта необходимо вызвать контекстное меню вкладки _Package Explorer_ (то есть щёлкнуть правой кнопкой мыши в пустой области этой вкладки):
 
-![рабочее окно Eclipse](master/pic/subsid-new-page/screen-02.png)
+![Package Explorer](https://github.com/yermochenko/itacademy/blob/master/pic/subsid-new-page/screen-02.png)
 
 В открывшемся окне выбрать пункт меню `New`:
 
-![рабочее окно Eclipse](master/pic/subsid-new-page/screen-03.png)
+![контекстное меню Package Explorer](https://github.com/yermochenko/itacademy/blob/master/pic/subsid-new-page/screen-03.png)

@@ -16,6 +16,6 @@
 
 [Изменение перспективы в Eclipse](subsid-change-perspective)
 
-[Работа с GitHub](subsid-commit)
+[Работа с GitHub](subsid-github)
 
 [Горячие клавиши Eclipse](subsid-hotkeys)
